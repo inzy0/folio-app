@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folio — book workspace</title>
+<link rel="stylesheet" href="web/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/library"><span class="mark">F</span>Folio</a>
+  <nav id="nav">
+    <a href="#/library" data-r="library">Library</a>
+    <a href="#/ask" data-r="ask" title="Ask any question across every book">Ask</a>
+    <a href="#/explore" data-r="explore" title="Your books + your map + Wikipedia + recent research, in one search">Explore</a>
+    <a href="#/progress" data-r="progress" title="Chapters read, reading time, quiz results, study deck">Progress</a>
+    <a href="#/study" data-r="study" title="Flashcards with spaced repetition">Study<span id="duebadge" class="nbadge hidden"></span></a>
+    <a href="#/topics" data-r="topics">Topics</a>
+    <a href="#/map" data-r="map">Map</a>
+    <a href="#/thoughts" data-r="thoughts">Thoughts</a>
+    <a href="#/notes" data-r="notes" title="Your highlights, comments, questions, links and files">Notes</a>
+    <a href="#/plans" data-r="plans" title="Practice plans built from your books, ticked off day by day">Practice</a>
+    <a href="#/readings" data-r="readings">Readings</a>
+    <a href="#/profile" data-r="profile" title="Your profile: shapes every AI reading">How I think</a>
+    <a href="#/activity" data-r="activity">Activity</a>
+    <a href="#/trash" data-r="trash" title="Archived things: restore them or delete them for good">Archive</a>
+    <a href="#/connect" data-r="connect" title="Use Folio from the GitHub page">Connect</a>
+  </nav>
+  <form id="gsearch" class="gsearch"><input id="q" placeholder="Search every book…  ( / )" autocomplete="off"></form>
+  <button id="theme" class="ghost" title="Light / dark">◐</button>
+  <div id="status" class="status" title="Local model and job status"></div>
+</header>
+<main id="app"></main>
+<div id="selbar" class="selbar hidden"></div>
+<div id="modal" class="modal hidden"><div class="sheet" id="sheet"></div></div>
+<div id="toast" class="toast hidden"></div>
+<script src="web/md.js"></script>
+<script src="web/map.js"></script>
+<script src="web/viz.js"></script>
+<script src="web/audio.js"></script>
+<script src="web/app.js"></script>
+<script src="web/reader.js"></script>
+<script src="web/learn.js"></script>
+<script src="web/tools.js"></script>
+<script src="web/video.js"></script>
+<script src="web/notes.js"></script>
+</body>
+</html>
